@@ -1,0 +1,80 @@
+/* help.css */
+
+.help-wrapper {
+  padding: 3rem 1.5rem;
+  background-color: #f5f7fa;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.faq-section {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+}
+
+.faq-heading {
+  text-align: center;
+  font-size: 2.25rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 0.5rem;
+}
+
+.faq-subtext {
+  text-align: center;
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 2rem;
+  line-height: 1.5;
+}
+
+.faq-container {
+  margin-top: 1.5rem;
+}
+
+/* FAQ Component Overrides */
+.faq-row-wrapper {
+  border-bottom: 1px solid #e0e0e0;
+  padding: 1rem 0;
+}
+
+.faq-title {
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: #333;
+}
+
+.faq-content {
+  font-size: 1rem;
+  color: #444;
+  margin-top: 0.5rem;
+  line-height: 1.6;
+}
+
+a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .faq-section {
+    padding: 1.5rem;
+  }
+
+  .faq-heading {
+    font-size: 1.75rem;
+  }
+
+  .faq-subtext {
+    font-size: 0.95rem;
+  }
+}
